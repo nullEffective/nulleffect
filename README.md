@@ -281,7 +281,7 @@ Required secrets:
 
 ## 📄 License
 
-MIT
+MIT with an AI use prohibition. See [LICENSE](LICENSE).
 
 ## 🆘 Support
 

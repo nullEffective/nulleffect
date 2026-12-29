@@ -1,0 +1,50 @@
+MIT License with AI Use Prohibition
+
+Copyright (c) 2025-2026 Stephen Leonard
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+ADDITIONAL CONDITION
+
+The permissions granted above are subject to the following additional
+condition, which prevails over anything to the contrary above, including the
+words "without restriction".
+
+AI USE PROHIBITION
+
+No AI System may use the Software for any reason, and no person or entity may
+use the Software with, in, or for an AI System for any reason. This includes,
+without limitation, accessing, scraping, ingesting, indexing, embedding,
+analyzing, summarizing, reproducing, or modifying the Software; using it as
+input, prompt, context, or retrieval data; and using it to train, fine-tune,
+evaluate, test, distill, or develop any AI System or dataset.
+
+"AI System" means any machine learning or artificial intelligence model,
+including large language models and other generative models, and any product,
+service, agent, crawler, or tool that uses or supplies data to one.
+
+Exception: this prohibition does not apply to AI Systems operated by the
+copyright holder, or at the copyright holder's direction and on the copyright
+holder's behalf.
+
+THIRD-PARTY MATERIAL
+
+Third-party material included in this repository remains under its own license
+and ownership. Nothing in this file claims rights in, or changes the terms of,
+that material.
